@@ -1,0 +1,12 @@
+{
+    "name": "simple-task-manager",
+    "version": "1.0.0",
+    "description": "简易任务管理系统",
+    "main": "src/index.js",
+    "scripts": {
+        "start": "node src/index.js"
+    },
+    "keywords": ["task", "manager", "simple"],
+    "author": "MCPMark Team",
+    "license": "MIT"
+}
